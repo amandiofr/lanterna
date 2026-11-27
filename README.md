@@ -1,5 +1,7 @@
 # Lanterna
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/amandiofr)
+
 Minimal Android flashlight with no screen and no ads.
 
 - Tap the icon: the torch turns on, with a "Lanterna acesa" notification.
