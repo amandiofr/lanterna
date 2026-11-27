@@ -16,6 +16,11 @@ A flashlight for Android phones, and nothing else: no screen, no ads.
 - **Tap the icon again**, or the notification: the torch turns off.
 - The torch turns itself off after 30 minutes, so the battery doesn't run flat if you forget it.
 
+## License
+
+GNU GPL v3: you are free to use, change and share this app, as long as what you share stays free and open,
+under the same license. Full text: [click here](LICENSE).
+
 ## For developers
 
 Building and the icon: [click here](docs/TECHNICAL.md).
