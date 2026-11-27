@@ -2,21 +2,20 @@
 
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/amandiofr)
 
-Minimal Android flashlight with no screen and no ads.
+A flashlight for Android phones, and nothing else: no screen, no ads.
 
-- Tap the icon: the torch turns on, with a "Lanterna acesa" notification.
-- Tap the icon again, or the notification: the torch turns off.
-- The torch switches itself off after 30 minutes.
+## Install
 
-`icon.ps1` draws the launcher icon (white screw-in bulb on yellow):
+1. On the phone, open the download page: [click here](https://github.com/amandiofr/lanterna/releases/latest).
+2. Under **Assets**, tap the file ending in `.apk`.
+3. Open the downloaded file and tap **Install**. If Android or Play Protect asks, allow it.
 
-```
-powershell -File icon.ps1 -out app\src\main\res\mipmap-xxxhdpi\ic_launcher.png -S 192
-```
+## Use
 
-Build and install:
+- **Tap the Lanterna icon**: the torch turns on, and a "Lanterna acesa" notification appears.
+- **Tap the icon again**, or the notification: the torch turns off.
+- The torch turns itself off after 30 minutes, so the battery doesn't run flat if you forget it.
 
-```
-gradlew assembleRelease
-adb install -r app\build\outputs\apk\release\app-release.apk
-```
+## For developers
+
+Building and the icon: [click here](docs/TECHNICAL.md).
